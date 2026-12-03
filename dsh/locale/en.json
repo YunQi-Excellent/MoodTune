@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "MoodTune Music",
+    "description": "Conversational music: search by mood, a global player and a 10-band EQ, stored in DSH's own storage.",
+    "detail": "docs/DETAIL.md"
+  }
+}

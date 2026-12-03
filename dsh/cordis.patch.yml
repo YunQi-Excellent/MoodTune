@@ -1,0 +1,5 @@
+# MoodTune 插件行。Host 半由此行加载，Client 半由 dsh.client 声明自动挂载。
+- insert:
+    - id: moodtune-dsh
+      name: moodtune-dsh
+      config: {}
