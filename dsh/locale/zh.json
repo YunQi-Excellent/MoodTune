@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "MoodTune 音乐",
+    "description": "对话式音乐助手：按语境找歌、全局播放器与 10 段 EQ，数据存在 DSH 自己的存储里。",
+    "detail": "docs/DETAIL.md"
+  }
+}
